@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "拾光 · 本地优先的相机照片管理工具（RAW / JPEG）"
 readme = "README.md"
 requires-python = ">=3.11"
+license = { text = "GPL-3.0-only" }
 dependencies = [
     "PySide6-Essentials>=6.7",
     "Pillow>=10.0",

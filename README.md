@@ -110,8 +110,15 @@ shiguang-photo-manager/
 - Life Journey 的富文本保存在本地 HTML 中：暂不支持全文搜索、导出 PDF/Word、打印、文字颜色/高亮、表格、页内拖拽缩放照片；暂不支持贴纸/胶带装饰。
 - 各品牌 RAW 解码取决于 LibRaw 的能力；ARW 已用真实 Sony 相机照片验证，其他品牌未逐一实测。
 
-## 许可说明
+## 开源许可证
 
-- 随软件附带的 11 款字体按 **SIL Open Font License 1.1** 分发，详见 [FONT_LICENSES.md](FONT_LICENSES.md)；系统字体（微软雅黑、楷体等）不随仓库分发。
-- 应用代码目前**未附加开源许可证**（版权归作者所有）。如需以 MIT / Apache-2.0 等方式开源，请先在仓库中补充 LICENSE 文件。
-- 运行依赖（PySide6-Essentials、Pillow、numpy、pillow-heif、rawpy、exifread）各自遵循其上游开源许可。
+本项目应用代码以 **GNU General Public License v3.0（GPL-3.0-only）** 发布，Copyright (C) 2026 rockfreshman，完整条款见 [LICENSE](LICENSE)。
+
+- 你可以自由使用、修改和再分发本软件，包括商业用途。
+- 如果你向他人分发本软件或其修改版，必须以 GPL-3.0 公开完整对应源码、保留版权与许可声明，并让衍生作品同样采用 GPL-3.0；不得附加额外法律限制。
+- 只在自己本地使用或修改、不对外分发时，没有公开源码的义务。
+
+### 第三方作品与依赖
+
+- 随软件附带的 11 款字体按 **SIL Open Font License 1.1** 分发，详见 [FONT_LICENSES.md](FONT_LICENSES.md)；系统字体（微软雅黑、楷体等）不随仓库分发。字体是独立第三方作品，其许可不因本项目采用 GPLv3 而改变。
+- 运行依赖（PySide6-Essentials、Pillow、numpy、pillow-heif、rawpy、exifread）各自遵循其上游开源许可；其中 PySide6 提供 LGPLv3 / GPLv3 / 商业许可。它们不包含在本仓库中，由 `requirements.txt` / `pip` 单独安装。
