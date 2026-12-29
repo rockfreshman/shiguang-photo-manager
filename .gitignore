@@ -1,0 +1,24 @@
+# Local runtime environments and dependency caches (never commit)
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# Local photo library data, temp files and local-only screenshots
+data/
+.tmp/
+.tmp_*
+docs/
+*.log
+
+# Editor / OS extras
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

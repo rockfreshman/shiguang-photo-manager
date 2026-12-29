@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shiguang-photo-manager"
+version = "0.1.0"
+description = "拾光 · 本地优先的相机照片管理工具（RAW / JPEG）"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6-Essentials>=6.7",
+    "Pillow>=10.0",
+    "numpy>=1.26",
+    "pillow-heif>=0.16",
+    "rawpy>=0.23",
+    "exifread>=3.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+shiguang = "photo_manager.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+photo_manager = [
+    "resources/fonts/*.ttf",
+    "resources/fonts/licenses/*.txt",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q -p no:cacheprovider"
